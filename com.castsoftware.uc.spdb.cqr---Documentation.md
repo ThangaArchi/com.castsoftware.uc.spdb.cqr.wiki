@@ -18,7 +18,7 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 * [Release Notes](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki/_new#release-notes)
 
 ## Introduction
-The extension contains quality rules that detects defects related to COM Components for .Net applications. The list of the rules is defined below.
+The extension contains SPDB customer specific quality rules for C, Header, Pc and Ec files that will detecets and report as violation. The list of the rules are defined below.
 
 ## In what situation should you install this extension?
 This extension should be used compulsorily for every application which will be scanned through CAST AIP. It become more critical when the scope is Function Point.
