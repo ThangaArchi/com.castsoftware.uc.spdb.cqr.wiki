@@ -3,7 +3,7 @@ Welcome to the com.castsoftware.uc.spdb.cpecqr wiki!
 Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production. The extension is published under GNU LGPL v3 open source license
 
 # Table of Content
-* [Introduction](https://github.com/ThangaArchi/com.castsoftware.uc.spdb.cqr/wiki/com.castsoftware.uc.spdb.cqr_Documentation#introduction)
+* [Introduction](https://github.com/ThangaArchi/com.castsoftware.uc.spdb.cqr/wiki#introduction)
 * [In what situation should you install this extension?](https://github.com/ThangaArchi/com.castsoftware.uc.spdb.cqr/wiki/com.castsoftware.uc.spdb.cqr_Documentation#in-what-situation-should-you-install-this-extension)
 * [CAST AIP versions compatibility](https://github.com/ThangaArchi/com.castsoftware.uc.spdb.cqr/wiki/com.castsoftware.uc.spdb.cqr_Documentation#cast-aip-compatibility)
 * [Supported DBMS servers](https://github.com/ThangaArchi/com.castsoftware.uc.spdb.cqr/wiki/com.castsoftware.uc.spdb.cqr_Documentation#supported-dbms-servers)
