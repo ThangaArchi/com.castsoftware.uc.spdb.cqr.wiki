@@ -3,19 +3,19 @@ Welcome to the com.castsoftware.uc.spdb.cpecqr wiki!
 Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production. The extension is published under GNU LGPL v3 open source license
 
 # Table of Content
-* [Introduction](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki/_new#introduction)
-* [In what situation should you install this extension?](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki/_new#in-what-situation-should-you-install-this-extension)
-* [CAST AIP versions compatibility](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki/_new#cast-aip-compatibility)
-* [Supported DBMS servers](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki/_new#supported-dbms-servers)
-* [Configuration instructions](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki/_new#configuration-instructions)
-* [Operation instructions](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki/_new#operation-instructions)
-* * [Analysis processing](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki/_new#analysis-processing)
+* [Introduction](https://github.com/ThangaArchi/com.castsoftware.uc.spdb.cqr/wiki/com.castsoftware.uc.spdb.cqr_Documentation/_edit#introduction)
+* [In what situation should you install this extension?](https://github.com/ThangaArchi/com.castsoftware.uc.spdb.cqr/wiki/com.castsoftware.uc.spdb.cqr_Documentation/_edit#in-what-situation-should-you-install-this-extension)
+* [CAST AIP versions compatibility](https://github.com/ThangaArchi/com.castsoftware.uc.spdb.cqr/wiki/com.castsoftware.uc.spdb.cqr_Documentation/_edit#cast-aip-compatibility)
+* [Supported DBMS servers](https://github.com/ThangaArchi/com.castsoftware.uc.spdb.cqr/wiki/com.castsoftware.uc.spdb.cqr_Documentation/_edit#supported-dbms-servers)
+* [Configuration instructions](https://github.com/ThangaArchi/com.castsoftware.uc.spdb.cqr/wiki/com.castsoftware.uc.spdb.cqr_Documentation/_edit#configuration-instructions)
+* [Operation instructions](https://github.com/ThangaArchi/com.castsoftware.uc.spdb.cqr/wiki/com.castsoftware.uc.spdb.cqr_Documentation/_edit#operation-instructions)
+* * [Analysis processing](https://github.com/ThangaArchi/com.castsoftware.uc.spdb.cqr/wiki/com.castsoftware.uc.spdb.cqr_Documentation/_edit#analysis-processing)
 * * Checks to be performed upon analysis
-* [What results can you expect?](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki/_new#what-results-can-you-expect)
-* [Known issues](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki/_new#known-issues)
-* [Limitations and potential enhancements](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki/_new#limitations-and-potential-enhancements)
-* [Versions](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki/_new#versions)
-* [Release Notes](https://github.com/CAST-Extend/com.castsoftware.uc.spdb.cpecqr/wiki/_new#release-notes)
+* [What results can you expect?](https://github.com/ThangaArchi/com.castsoftware.uc.spdb.cqr/wiki/com.castsoftware.uc.spdb.cqr_Documentation/_edit#what-results-can-you-expect)
+* [Known issues](https://github.com/ThangaArchi/com.castsoftware.uc.spdb.cqr/wiki/com.castsoftware.uc.spdb.cqr_Documentation/_edit#known-issues)
+* [Limitations and potential enhancements](https://github.com/ThangaArchi/com.castsoftware.uc.spdb.cqr/wiki/com.castsoftware.uc.spdb.cqr_Documentation/_edit#limitations-and-potential-enhancements)
+* [Versions](https://github.com/ThangaArchi/com.castsoftware.uc.spdb.cqr/wiki/com.castsoftware.uc.spdb.cqr_Documentation/_edit#versions)
+* [Release Notes](https://github.com/ThangaArchi/com.castsoftware.uc.spdb.cqr/wiki/com.castsoftware.uc.spdb.cqr_Documentation/_edit#release-notes)
 
 ## Introduction
 The extension contains SPDB customer specific quality rules for C, Header, Pc and Ec files that will detecets and report as violation. The list of the rules are defined below.
