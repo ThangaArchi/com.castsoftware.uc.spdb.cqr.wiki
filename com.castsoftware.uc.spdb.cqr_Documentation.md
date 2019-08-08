@@ -65,6 +65,9 @@ none reported. Please report the issues to tooling team
 
 ## Limitations and potential enhancements
 add any if known enhancement
+Below rules will not violate for all client as this implementation is specific to Client.
+* Close and release file handle, heap memory, database cursor and other system resources in time to avoid system resource exhaustion attack.
+* Security code to consider guarding against SQL injection vulnerabilities.
 
 ## Versions
 Version 1.0.0
